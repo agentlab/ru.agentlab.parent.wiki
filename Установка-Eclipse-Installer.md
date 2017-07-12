@@ -17,7 +17,7 @@
 ## 2. Скачайте Eclipse Installer
 
 * Скачать последнюю ночную сборку Eclipse Installer (Oomph) по ссылке [[https://wiki.eclipse.org/Eclipse_Installer]]
-** См. ссылки из строчки "To download the latest nightly build of the installer..."
+  * См. ссылки из строчки "To download the latest nightly build of the installer..."
 
 ## 3. Запустите Eclipse Installer
 
@@ -27,7 +27,9 @@
 
 [[images/Oomph_SwitchAdvanced.png]]
 
-## 5. Если при переключении Eclipse Installer предложит установить его в постоянную папку, сделайте это
+## 5. Установка в постоянную папку
+
+Если при переключении Eclipse Installer предложит установить его в постоянную папку, сделайте это
 
 ## 6. Проверьте, что версия Eclipse Installer 1.7.0 или выше
 
